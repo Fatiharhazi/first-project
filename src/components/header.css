@@ -5,5 +5,8 @@ header{
 .nav-link{
     color: #e6e6e6 !important;
     font-size:20px !important;
-    
+}
+
+ul{
+ gap: 100px !important;
 }

@@ -6,7 +6,7 @@ export default function Header() {
     <header className='d-flex justify-content-between  ' >
       <h1>AICHA</h1>
       <nav className="navbar navbar-expand-lg  ">
-        <ul className="navbar-nav">
+        <ul className="navbar-nav ">
           <li className="nav-item">
             <Link className="nav-link" to="/">
               Home
