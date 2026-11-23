@@ -11,7 +11,8 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store} >
     <BrowserRouter>
-      <Header />
+      <Header/>
+
       <Footer/>
     </BrowserRouter>
     </Provider>
