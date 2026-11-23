@@ -1,0 +1,85 @@
+.produits-section {
+  width: 100%;
+  padding: 48px 28px;
+  background: #fff;
+  color: #111;
+  text-align: left;
+}
+
+.produits-section h2 {
+  margin: 0 0 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.produits-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.produit-card {
+  flex: 1 1 240px;
+  max-width: 320px;
+  overflow: hidden;
+  border: 1px solid #ececec;
+  background: #fff;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.produit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.produit-image {
+  width: 100%;
+  height: 280px;
+  display: block;
+  object-fit: cover;
+  background: #f3f3f3;
+}
+
+.produit-info {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 18px;
+}
+
+.produit-info h3,
+.produit-info p {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.produit-info h3 {
+  font-size: 18px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+h2{
+  text-align: center;
+}
+
+.produit-info p {
+  color: #666;
+  font-size: 14px;
+}
+
+.produit-info .produit-price {
+  color: #111;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .produits-section {
+    padding: 32px 16px;
+  }
+
+  .produit-card {
+    max-width: none;
+  }
+}

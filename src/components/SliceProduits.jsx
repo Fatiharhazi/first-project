@@ -1,4 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
+
 const initialState={
     produits:[{
         id: 1,
@@ -8,7 +9,7 @@ const initialState={
         size:'M',
         genre:'femme',
         soldes:true,
-        image:'https://images.unsplash.com/photo-1618354690420-7f8e1c3b5d4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80'},
+        image:'public/hoodies.jpeg'},
         {
         id: 2,
         nom:'T-shirt',
@@ -17,7 +18,7 @@ const initialState={
         size:'M',
         genre:'femme',
         soldes:false,
-        image:'https://images.unsplash.com/photo-1618354690420-7f8e1c3b5d4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80'},
+        image:'public/t-shirt.jpeg'},
         {
             id: 3,
             nom:'hoodie',
@@ -26,12 +27,12 @@ const initialState={
             size:'M',
             genre:'homme',
             soldes:true,
-            image:'https://images.unsplash.com/photo-1618354690420-7f8e1c3b5d4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80'}
+            image:'public/hoodies.jpeg'}
         ]
     
 }
 
-export const SliceProduits=createSlice({
+const SliceProduits=createSlice({
     name:'SliceProduits',
     initialState: initialState,
     reducers:{
@@ -50,3 +51,5 @@ export const SliceProduits=createSlice({
         }
     }
 })
+export const {ajouterProduit,supprimerProduits,modifier}=SliceProduits.actions;
+export {SliceProduits} ;

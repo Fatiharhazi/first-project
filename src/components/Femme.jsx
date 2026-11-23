@@ -1,16 +1,20 @@
-import React from 'react'
-import { useState } from 'react';
-import { useEffect } from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import { useDispatch, useSelector } from 'react-redux';
+import { useSelector } from 'react-redux';
 import Produit from './Produit';
+import './produits.css';
+
 export default function Femme() {
-    const produitFemme=useSelector((state)=>state.produits);
-    const produitFemmeFiltered = produitFemme.filter((p) => p.genre === 'femme');
+  const produits = useSelector((state) => state.produits.produits);
+  const produitFemmeFiltered = produits.filter((p) => p.genre === 'femme');
+
   return (
-    <div >
+    <section className="produits-section">
       <h2>Produits pour les femmes</h2>
-      {produitFemmeFiltered.map((p) => (<Produit key={p.id} p={p} />))}
-    </div>
-  )
+      <div className="produits-grid">
+        {produitFemmeFiltered.map((p) => (
+          <Produit key={p.id} p={p} />
+        ))}
+      </div>
+    </section>
+  );
 }
