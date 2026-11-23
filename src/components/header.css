@@ -1,12 +1,122 @@
-header{
-    background-color: #374263;
-    color: #e6e6e6;
-}
-.nav-link{
-    color: #e6e6e6 !important;
-    font-size:20px !important;
+
+* {
+  box-sizing: border-box;
 }
 
-ul{
- gap: 100px !important;
+.site-header {
+  width: 100%;
+  height: 78px;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr);
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+  color: #111;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  justify-self: start;
+  color: #111;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+}
+
+.main-nav a {
+  color: #111;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 78px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  height: 1.5px;
+  background: #111;
+  transform: scaleX(0);
+  transition: transform 180ms ease;
+}
+
+.main-nav a:hover::after {
+  transform: scaleX(1);
+  color: red;
+}
+
+.header-actions {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-icon {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  color: #111;
+  text-decoration: none;
+}
+
+.header-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    height: auto;
+    min-height: 68px;
+    grid-template-columns: 1fr auto;
+    padding: 12px 18px;
+  }
+
+  .brand {
+    font-size: 24px;
+  }
+
+  .main-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 24px;
+    border-top: 1px solid #eee;
+  }
+
+  .main-nav a {
+    line-height: 46px;
+  }
+
+  .main-nav a::after {
+    bottom: 8px;
+  }
 }
