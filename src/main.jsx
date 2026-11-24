@@ -11,6 +11,7 @@ import Homme from './components/Homme';
 import Hoodies from './components/Hoodies';
 import T_shirts from './components/T-shirts';
 import Accueil from './components/Accueil';
+import Soldes from './components/Soldes';
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store} >
@@ -22,6 +23,7 @@ createRoot(document.getElementById('root')).render(
           <Route path='/Hoodies' element={<Hoodies />}/>
           <Route path='/T-Shirts'  element={ <T_shirts/>}/>
           <Route path='/' element={<Accueil/>}/>
+          <Route path='/soldes' element={<Soldes />} />
       </Routes>
         <Footer />
       </BrowserRouter>
