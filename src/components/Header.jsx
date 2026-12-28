@@ -26,8 +26,8 @@ const BagIcon = () => (
 export default function Header() {
   return (
     <header className="site-header">
-      <Link className="brand" to="/" aria-label="Aicha Rhazi accueil">
-        AICHA RHAZI
+      <Link className="brand" to="/" aria-label="RHAZI accueil">
+        RHAZI
       </Link>
 
       <nav className="main-nav" aria-label="Navigation principale">
@@ -46,7 +46,7 @@ export default function Header() {
         <Link className="header-icon" to="/Compte" aria-label="Compte">
           <UserIcon />
         </Link>
-        <Link className="header-icon" to="/Panier" aria-label="Panier">
+        <Link className="header-icon" to="/Panier"  aria-label="Panier">
           <BagIcon />
         </Link>
       </div>

@@ -33,6 +33,7 @@
   display: flex;
   align-items: center;
   gap: 28px;
+  justify-content: flex-end;
 }
 
 .footer-links a {

@@ -1,3 +1,6 @@
+import React from 'react';
+import './produits.css';
+import ButtonAjouter from './ButtonAjouter';
 export default function Produit({p}) {
   return (
     <article className="produit-card">
@@ -12,7 +15,7 @@ export default function Produit({p}) {
         <h3>{p.nom}</h3>
         <p>{p.description}</p>
         <p className="produit-price">{p.price.toFixed(2)} MAD</p>
-        <button className="btn">Ajouter +</button>
+     <ButtonAjouter p={p} />
       </div>
     </article>
   );

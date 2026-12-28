@@ -5,7 +5,6 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-content">
-        <p className="footer-brand">AICHA RHAZI</p>
         <div className="footer-links">
           <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
           <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>

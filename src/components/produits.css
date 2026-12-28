@@ -4,6 +4,7 @@
   background: #fff;
   color: #111;
   text-align: left;
+  box-sizing: border-box;
 }
 
 .produits-section h2 {
@@ -11,17 +12,16 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 28px;
   font-weight: 800;
+  text-align: center;
 }
 
 .produits-grid {
-  display: flex;
-  flex-wrap: nowrap;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
 
 .produit-card {
-  flex: 1 1 240px;
-  max-width: 320px;
   overflow: hidden;
   border: 1px solid #ececec;
   background: #fff;
@@ -30,7 +30,7 @@
 
 .produit-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 12px 28px rgba(244, 94, 94, 0.08);
 }
 
 .produit-image {
@@ -43,7 +43,9 @@
 
 .produit-info {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 8px;
   padding: 18px;
 }
@@ -59,9 +61,6 @@
   font-weight: 800;
   text-transform: capitalize;
 }
-h2{
-  text-align: center;
-}
 
 .produit-info p {
   color: #666;
@@ -74,12 +73,32 @@ h2{
   font-weight: 800;
 }
 
+@media (max-width: 900px) {
+  .produits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 600px) {
   .produits-section {
     padding: 32px 16px;
   }
 
-  .produit-card {
-    max-width: none;
+  .produits-grid {
+    grid-template-columns: 1fr;
   }
+}
+
+.btn{
+  background-color: #D9CFB2;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 6px;
+  width: 100%;
 }
