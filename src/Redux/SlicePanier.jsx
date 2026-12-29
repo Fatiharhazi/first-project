@@ -1,7 +1,16 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState={
-    produits:{}
+    produits:[{
+         id: 40,
+            nom:'hoodie',
+            price:20,
+            description:'produit de test',
+            size:'M',
+            genre:'homme',
+            soldes:true,
+            image:'public/img18.jpg'
+    }]
 };
 const slicePanier=createSlice({
     name:'slicePanier',

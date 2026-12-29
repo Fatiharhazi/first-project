@@ -13,6 +13,7 @@ import T_shirts from './components/T-shirts';
 import Accueil from './components/Accueil';
 import Soldes from './components/Soldes';
 import Search from './components/Search';
+import Panier from './components/Panier';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -27,6 +28,7 @@ createRoot(document.getElementById('root')).render(
           <Route path='/' element={<Accueil/>}/>
           <Route path='/soldes' element={<Soldes />} />
           <Route path='/search' element={<Search />} />
+          <Route path='/Panier' element={<Panier />} />
       </Routes>
         <Footer />
       </BrowserRouter>

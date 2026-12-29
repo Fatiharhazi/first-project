@@ -4,6 +4,6 @@ import { slicePanier } from "./SlicePanier";
 export const store = configureStore({
     reducer:{
         produits:SliceProduits.reducer,
-        panier:slicePanier,
+        panier:slicePanier.reducer,
     }
 })
