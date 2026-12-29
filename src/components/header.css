@@ -76,19 +76,12 @@
   height: 24px;
   display: grid;
   place-items: center;
-  color: #111;
+    transform: translateY(-50%);
+  color: #00040a;
   text-decoration: none;
 }
 
-.header-icon svg {
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
+
 
 @media (max-width: 900px) {
   .site-header {
@@ -119,4 +112,14 @@
   .main-nav a::after {
     bottom: 8px;
   }
+}
+ .header-icon .icons{
+   position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00040a;
+  display: flex;
+  pointer-events: none;
+  
 }

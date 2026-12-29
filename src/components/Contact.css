@@ -1,0 +1,38 @@
+.container {
+    gap: 100px;
+    display: flex;
+    flex-direction: row;
+    
+}
+h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container div {
+
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.container img {
+    width: 50%;
+    height: 50%;
+    object-fit: contain;
+    view-transition-name: photo;
+}
+img:hover {
+    animation: photo 1s linear;
+}
+
+@keyframes photo {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

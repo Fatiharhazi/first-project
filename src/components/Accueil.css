@@ -17,4 +17,27 @@ p{
   text-align: center;
   
 }
+.icons {
+  position: relative;
+  margin-bottom: 12px;
+}
+.icons .icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00040a;
+  display: flex;
+  pointer-events: none;
+ 
+}
+.icons input {
+  width: 100%;
+  padding: 12px 45px 12px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  text-align: right;
+  outline: none;
+  box-sizing: border-box;
+}
 
