@@ -1,10 +1,13 @@
 
 import './commonde.css';
+import { ajouteCommande } from '../Redux/SliceCommands';
 import { useContext } from 'react';
 import { UserContext } from './Contexte';
 import { FaUser, FaPhone, FaLocationDot, FaBagShopping } from 'react-icons/fa6';
+import { useDispatch } from 'react-redux';
 function Commande() {
-    const {Client,setClient}=useContext(UserContext);
+    const dispatch=useDispatch();
+    const {Client,setClient,Sizechoisies,Quantite,couleursChoisies,produits}=useContext(UserContext);
     const {nomcomplet,phone,ville,adress} = Client;
     const onChange = (e) => {
       setClient({ ...Client, [e.target.name]: e.target.value });
@@ -40,7 +43,18 @@ function Commande() {
         </div>
         
     </div>
-    <button className='btn1' type='button'>demander<span><FaBagShopping></FaBagShopping></span></button>
+   <button
+  className='btn1'
+  type='button'
+  onClick={() => dispatch(ajouteCommande({
+    Client,
+    Sizechoisies,
+    Quantite,
+    couleursChoisies,
+    produits
+  }))}
+>Commander 
+<span><FaBagShopping></FaBagShopping></span></button>
  </form>
   )
 }

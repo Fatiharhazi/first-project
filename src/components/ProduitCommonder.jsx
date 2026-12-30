@@ -2,7 +2,7 @@ import { useSelector } from "react-redux";
 import{useParams} from 'react-router-dom';
 import Commande from "./Commande";
 import './commondeProduit.css'
-import { useState } from "react";
+import {useState } from "react";
 import {UserContext} from './Contexte';
 function ProduitCommonder() {
     const[Client,setClient]=useState({
@@ -11,6 +11,7 @@ function ProduitCommonder() {
         ville:'casa',
         adress:'hay el matar'
     });
+    
     const[Sizechoisies,setSizechoisies]=useState([]);
     const [couleursChoisies,setcouleursChoisies]=useState('');
     const[Quantite,setQuantite]=useState(0);
@@ -45,7 +46,8 @@ function ProduitCommonder() {
                 return<span  className={Sizechoisies.includes(s) ? 'size active' : 'size'}
                 
                      onClick={(e)=>setSizechoisies([...Sizechoisies,s])}
-                >{s} </span>
+                >{s}
+                </span>
             })
         }
        </div>
@@ -54,7 +56,7 @@ function ProduitCommonder() {
         <input type="number"    value={Quantite} name="quantite" onChange={(e)=>onChange(e)} />
        </form>
        </div>
-       <UserContext.Provider value={{Client,setClient}}>
+       <UserContext.Provider value={{Client,setClient,Sizechoisies,Quantite,couleursChoisies,produits}}>
         <Commande/>
         </UserContext.Provider>
         </div>
