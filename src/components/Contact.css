@@ -24,7 +24,7 @@ h2{
     object-fit: contain;
     view-transition-name: photo;
 }
-img:hover {
+.container img:hover {
     animation: photo 1s linear;
 }
 

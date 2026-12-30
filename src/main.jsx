@@ -14,6 +14,7 @@ import Accueil from './components/Accueil';
 import Soldes from './components/Soldes';
 import Search from './components/Search';
 import Panier from './components/Panier';
+import ProduitCommonder from './components/ProduitCommonder';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -29,6 +30,7 @@ createRoot(document.getElementById('root')).render(
           <Route path='/soldes' element={<Soldes />} />
           <Route path='/search' element={<Search />} />
           <Route path='/Panier' element={<Panier />} />
+          <Route path='/produitCommonder/:id' element={<ProduitCommonder/>}/>
       </Routes>
         <Footer />
       </BrowserRouter>

@@ -1,9 +1,12 @@
 import React from 'react';
+import {  Link } from 'react-router-dom';
 import './produits.css';
 import ButtonAjouter from './ButtonAjouter';
 export default function Produit({p}) {
   return (
+    
     <article className="produit-card">
+      <Link to={`/produitCommonder/${p.id}`}>
       {p.image && (
         <img
           className="produit-image"
@@ -11,12 +14,13 @@ export default function Produit({p}) {
           alt={p.nom}
         />
       )}
+      </Link>
       <div className="produit-info">
         <h3>{p.nom}</h3>
-        <p>{p.description}</p>
         <p className="produit-price">{p.price.toFixed(2)} MAD</p>
      <ButtonAjouter p={p} />
       </div>
     </article>
+
   );
 }

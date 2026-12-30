@@ -1,0 +1,151 @@
+.container-global {
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    align-items: flex-start;
+    
+}
+
+.container-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.container-info h2 {
+    text-align: center;
+    font-size: 32px;
+    margin: 0 0 10px;
+    text-transform: capitalize;
+}
+
+.container-info p {
+    text-align: left;
+    margin: 0 0 15px;
+    color: #090808;
+    line-height: 1.6;
+    font-size: larger;
+    text-transform: capitalize;
+
+}
+.size.active {
+    background: black;
+    color: white;
+    border-color: black;
+}
+
+.container-info p:first-of-type {
+    font-size: 26px;
+    font-weight: bold;
+    color: #b0a78a;
+}
+
+.container-info h6 {
+    font-size: 16px;
+    margin: 20px 0 10px;
+}
+
+
+.couleur {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 3px solid #ddd;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    position: relative;
+}
+
+.couleur:hover {
+    transform: scale(1.1);
+}
+
+.couleur.active {
+    border-color: rgb(10, 0, 0);
+    transform: scale(1.15);
+}
+
+
+.couleur.active::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgb(245, 239, 239);
+}
+
+.size {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin: 15px 10px 0 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.couleur:hover, .size:hover {
+    border-color: black;
+}
+
+.quantite {
+    margin: 25px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.quantite input {
+    width: 80px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.image-container {
+    flex: 1;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+
+.container-info .commonde {
+    max-width: 100%;
+    margin: 20px 0 0;
+    padding: 20px;
+}
+
+.container-info .commonde > div {
+    flex-direction: column;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    .container-global {
+        flex-direction: column-reverse;
+        gap: 25px;
+    }
+
+    .container-info, .image-container {
+        width: 100%;
+    }
+}
+.container-info h2 {
+    font-family: 'Playfair Display', serif;
+}

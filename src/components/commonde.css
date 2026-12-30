@@ -1,0 +1,91 @@
+.commonde {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: #fbfaf6;
+}
+.commonde h2 {
+
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+
+.commonde > div {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.icons {
+    flex: 1;
+    position: relative;
+}
+
+.icons input {
+    width: 100%;
+    padding: 14px 45px 14px 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.icons input:focus {
+    border-color: #D9CFB2;
+}
+
+.icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 18px;
+    pointer-events: none;
+   
+
+   
+}
+
+.btn1 {
+    width: 100%;
+    padding: 15px;
+     font-size: 30px;
+     background-color: #D9CFB2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background: #b4ab8f;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 600px) {
+    .commonde > div {
+        flex-direction: column;
+    }
+}
+.btn1 span{
+    font-size: 30px;
+}
