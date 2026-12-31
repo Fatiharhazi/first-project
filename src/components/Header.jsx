@@ -24,9 +24,6 @@ export default function Header() {
         <Link className="header-icon" to="/Search" aria-label="Rechercher">
            <span className='icons'><FaMagnifyingGlass  /></span>
         </Link>
-        <Link className="header-icon" to="/Compte" aria-label="Compte">
-          <span className='icons'><FaUser /></span>
-        </Link>
         <Link className="header-icon" to="/Panier"  aria-label="Panier">
           <span className='icons'><FaCartShopping /></span>
         </Link>

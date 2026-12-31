@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 //import './index.css'
 import Header from './components/Header';
+import 'bootstrap/dist/css/bootstrap.min.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Provider } from 'react-redux';
 import {store} from './Redux/Store';
@@ -15,6 +16,7 @@ import Soldes from './components/Soldes';
 import Search from './components/Search';
 import Panier from './components/Panier';
 import ProduitCommonder from './components/ProduitCommonder';
+import Admin from './components/Admin';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -31,6 +33,7 @@ createRoot(document.getElementById('root')).render(
           <Route path='/search' element={<Search />} />
           <Route path='/Panier' element={<Panier />} />
           <Route path='/produitCommonder/:id' element={<ProduitCommonder/>}/>
+          <Route path='/Admin'  element={<Admin/>}/>
       </Routes>
         <Footer />
       </BrowserRouter>
