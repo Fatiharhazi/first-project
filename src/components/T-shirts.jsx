@@ -2,7 +2,7 @@ import React from 'react'
 import { useSelector} from 'react-redux';
 import { useState } from 'react';
 import Produit from './Produit';
-import './Accueil.css';
+import '../styles/Accueil.css';
 function T_shirts() {
     const T_shirts = useSelector((state) => state.produits.produits).filter((t) => t.nom ==='T-shirt');
   return (<>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { useSelector } from 'react-redux';
 import Produit from './Produit';
-import './Accueil.css';
+import '../styles/Accueil.css';
 function Hoodies() {
   const Hoodies = useSelector((state) => state.produits.produits).filter((state) => state.nom === 'hoodie');
   return (<>

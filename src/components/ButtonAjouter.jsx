@@ -1,4 +1,4 @@
-import './produits.css'
+import '../styles/produits.css'
 import{ajouterPanier} from '../Redux/SlicePanier';
 import { useDispatch } from 'react-redux';
 function ButtonAjouter({p}) {

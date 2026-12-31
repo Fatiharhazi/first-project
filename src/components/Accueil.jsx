@@ -1,7 +1,7 @@
 import React from 'react'
 import { useSelector } from 'react-redux'
 import Produit from './Produit';
-import './Accueil.css'
+import '../styles/Accueil.css'
 import Contact from './Contact';
 function Accueil() {
     const tousProduits=useSelector((state)=>state.produits.produits)

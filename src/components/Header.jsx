@@ -1,4 +1,4 @@
-import './header.css';
+import '../styles/header.css';
 import {  Link } from 'react-router-dom';
 import  'bootstrap/dist/css/bootstrap.min.css';
 import { FaCartShopping, FaUser, FaMagnifyingGlass } from 'react-icons/fa6';

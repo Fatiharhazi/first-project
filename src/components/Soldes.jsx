@@ -1,7 +1,7 @@
 import React from 'react'
 import { useSelector } from 'react-redux'
 import Produit from './Produit';
-import './Accueil.css'
+import '../styles/Accueil.css'
 function Soldes() {
     const soldes = useSelector((state) => state.produits.produits).filter((s) => s.soldes===true)
   return (

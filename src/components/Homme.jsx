@@ -1,7 +1,7 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { useSelector } from 'react-redux';
 import Produit from './Produit';
-import './produits.css';
+import '../styles/produits.css';
 
 export default function Homme() {
   const produits = useSelector((state) => state.produits.produits);

@@ -1,5 +1,5 @@
 
-import './commonde.css';
+import '../styles/commonde.css';
 
 import { ajouteCommande } from '../Redux/SliceCommands';
 import { useContext, useState } from 'react';

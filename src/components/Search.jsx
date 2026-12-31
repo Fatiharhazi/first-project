@@ -1,5 +1,5 @@
 import React from 'react'
-import './search.css';
+import '../styles/search.css';
 
 import {useState} from 'react';
 import {useSelector, useDispatch} from 'react-redux';

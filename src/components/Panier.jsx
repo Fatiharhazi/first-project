@@ -1,6 +1,6 @@
 import { useSelector } from 'react-redux';
 import Produit from './Produit';
-import './Accueil.css';
+import '../styles/Accueil.css';
 import Commande from './Commande';
 
 function Panier() {

@@ -1,4 +1,4 @@
-import './Contact.css';
+import '../styles/Contact.css';
 import {Link} from'react-router-dom';
 function Contact() {
   return (<div className='container'>

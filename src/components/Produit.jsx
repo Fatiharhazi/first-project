@@ -1,6 +1,6 @@
 import React from 'react';
 import {  Link } from 'react-router-dom';
-import './produits.css';
+import '../styles/produits.css';
 import ButtonAjouter from './ButtonAjouter';
 export default function Produit({p}) {
   return (
